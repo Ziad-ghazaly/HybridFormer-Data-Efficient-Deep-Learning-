@@ -42,13 +42,6 @@ This differs from prior hybrids that apply attention only post-recurrence or as 
 All improvements statistically significant: p < 0.001, large effect sizes (Cohen's d ≥ 1.26), Bonferroni-corrected.
 HybridFormer achieves **2.3× fewer parameters** than BENDR while outperforming it by **8.5%**.
 
-### Confusion Matrix (Within-Subject, Aggregated)
-
-![Confusion Matrix](docs/confusion-matrix.png)
-
-Overall accuracy: **92.6%** (2074/2240 trials). Left hand and right hand classification exceed 95%. The primary confusion is between feet (Class 2) and rest (Class 3) — neurophysiologically expected, as both involve reduced motor cortex activation relative to hand movements.
-
-
 
 ### Ablation Study
 
@@ -124,8 +117,6 @@ with reduction ratio $r = 4$ (bottleneck = 32 dimensions). The channel weights $
 ---
 
 ## Preprocessing Pipeline
-
-![Preprocessing Pipeline](docs/Preprocessing-pipeline.png)
 
 Raw 128-channel EEG (500 Hz, 4-second epochs) is transformed into the model input tensor $\mathbf{X} \in \mathbb{R}^{128 \times 400 \times 4}$ through four sequential stages:
 
