@@ -29,8 +29,6 @@ This differs from prior hybrids that apply attention only post-recurrence or as 
 
 ### Classification Performance
 
-![Model Comparison Table](docs/results-table.png)
-
 | Model | Within-Subject Acc. | Cross-Subject Acc. | Params |
 |---|---|---|---|
 | FBCSP + SVM | 73.2 ± 4.1% | 61.5 ± 3.8% | — |
@@ -50,6 +48,8 @@ HybridFormer achieves **2.3× fewer parameters** than BENDR while outperforming 
 
 Overall accuracy: **92.6%** (2074/2240 trials). Left hand and right hand classification exceed 95%. The primary confusion is between feet (Class 2) and rest (Class 3) — neurophysiologically expected, as both involve reduced motor cortex activation relative to hand movements.
 
+
+
 ### Ablation Study
 
 | Component Removed | Accuracy | Drop |
@@ -65,8 +65,6 @@ Every component contributes significantly. The CNN is the most critical — with
 ---
 
 ## Architecture
-
-![HybridFormer Architecture](docs/Model-architecture.png)
 
 ```
 Input: (B × 128 channels × 400 timepoints × 4 sub-bands)
